@@ -7,9 +7,17 @@ git clone https://github.com/moarram/headline.git
 ```
 
 In your `~/.zshrc`, source the `headline.zsh-theme` file in the repository.
-```
+```sh
 source your/path/to/headline.zsh-theme
 ```
+
+## Minimal
+Instead of cloning the whole repository, only download the theme file.
+```
+wget https://raw.githubusercontent.com/moarram/headline/main/headline.zsh-theme
+```
+
+Source the theme as before.
 
 ## [Oh-My-Zsh](https://github.com/ohmyzsh/ohmyzsh)
 Clone the repository into your themes directory.
