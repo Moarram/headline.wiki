@@ -1,1 +1,4 @@
-Welcome to the Headline wiki!
+*Welcome to the Headline wiki!*
+
+* [[Installation|Installation]]
+* [[Customization|Customization]]
