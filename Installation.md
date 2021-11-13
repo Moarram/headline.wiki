@@ -1,4 +1,4 @@
-To install Headline, download the `headline.zsh-theme` file and source it in your `~/.zshrc`. This can be done in a variety of ways.
+To install Headline, download the `headline.zsh-theme` file and source it in your `~/.zshrc`. To see your changes open a new shell (or reload with `. ~/.zshrc`).
 
 ## Standard
 Clone the repository.
