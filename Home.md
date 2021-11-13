@@ -1,4 +1,4 @@
-*Welcome to the Headline wiki!*
+This wiki contains supplemental documentation so the README isn't too crowded
 
 * [[Installation|Installation]]
 * [[Customization|Customization]]
