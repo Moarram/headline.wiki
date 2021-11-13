@@ -1,3 +1,3 @@
-* [[Home|Home]]
-* [[Installation|Installation]]
-* [[Customization|Customization]]
+[[Home|Home]]  
+[[Installation|Installation]]  
+[[Customization|Customization]]  
