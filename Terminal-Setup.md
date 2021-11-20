@@ -13,4 +13,4 @@ For symbols you could use a font patched with [Nerd Fonts](https://www.nerdfonts
 Choose your symbols by assigning to the variables `HEADLINE_USER_PREFIX`, `HEADLINE_HOST_PREFIX`, `HEADLINE_PATH_PREFIX`, and `HEADLINE_BRANCH_PREFIX`. You can do this in your `~/.zshrc` after the theme has been sourced, or in the theme file itself. The symbols I used are in comments in the theme file, but you will only see them properly once your font is installed.
 
 ### Colors
-Although the colors of the theme are customized with [ANSI SGR codes](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_(Select_Graphic_Rendition)_parameters) (see the Customization page), your terminal ultimately decides the exact color each code represents. Also, the background and cursor colors are set by the terminal.
+Although the colors of the theme are customized with [ANSI SGR codes](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_(Select_Graphic_Rendition)_parameters) (see the [[Customization|Customization]] page), it's worth noting that your terminal ultimately decides the exact color each code represents. Also, the background and cursor colors are set by the terminal.
