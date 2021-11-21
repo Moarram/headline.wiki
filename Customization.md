@@ -117,6 +117,12 @@ Characters used to represent each Git status.
 | *`HEADLINE_GIT_CONFLICTS`* | `✘`     | conflicts        |
 | *`HEADLINE_GIT_CLEAN`*     | (none)  | clean branch     |
 
+### Function Override
+The Git status information comes from the function `headline_git_status`. To use your own Git status function, such as `my_git_status`, you can re-define `headline_git_status` to call it like so:
+```
+headline_git_status() { print $(my_git_status) }
+```
+
 <br>
 
 
