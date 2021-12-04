@@ -1,4 +1,4 @@
-To make Headline look best, your terminal needs some configuration.
+The following features depend on terminal settings.
 
 <br>
 
@@ -28,3 +28,5 @@ The colors of the theme are customized with [ANSI SGR codes](https://en.wikipedi
 
 ### iTerm2
 The iTerm2 color schemes I use (featured in the screenshots) are available [here](https://github.com/Moarram/dotfiles/tree/main/itermcolors).
+
+<br>
