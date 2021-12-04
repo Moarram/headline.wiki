@@ -5,7 +5,7 @@ Take a look in the `headline.zsh-theme` file to see all the customization variab
 
 ## General
 ### Setting Variables
-You can set the Headline variables in your `~/.zshrc` after the theme is sourced (recommended), or in the theme file itself. *Variables set before the theme has been sourced are ignored.*
+You can set the Headline variables in your `~/.zshrc` after the theme is sourced (recommended), or in the theme file itself. *Variables set before the theme is sourced are ignored.*
 
 If you plan on tweaking a lot of variables, it's probably easiest to copy the whole customization section from the theme file into your `~/.zshrc`.
 
