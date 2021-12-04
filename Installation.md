@@ -49,3 +49,5 @@ Add the following line to your `~/.zshrc`.
 ```
 antigen bundle moarram/headline@main
 ```
+
+<br>
