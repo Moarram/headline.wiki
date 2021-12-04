@@ -27,4 +27,4 @@ Choose your symbols by assigning to the variables `HEADLINE_USER_PREFIX`, `HEADL
 The colors of the theme are customized with [ANSI SGR codes](https://en.wikipedia.org/wiki/ANSI_escape_code#SGR_(Select_Graphic_Rendition)_parameters) (see the [[Customization|Customization]] page), but it's worth noting that your terminal ultimately decides the exact color each code represents. Also, the background and cursor colors are set by the terminal.
 
 ### iTerm2
-The iTerm2 color schemes I use (featured in the screenshots) are available in my [dotfiles repository](https://github.com/Moarram/dotfiles).
+The iTerm2 color schemes I use (featured in the screenshots) are available [here](https://github.com/Moarram/dotfiles/tree/main/itermcolors).
