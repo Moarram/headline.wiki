@@ -1,5 +1,9 @@
 Take a look in the `headline.zsh-theme` file to see all the customization variables (they start [around line 70](https://github.com/Moarram/headline/blob/main/headline.zsh-theme#L70)). This wiki page is non-exhaustive.
 
+> <img src="https://raw.githubusercontent.com/moarram/headline/assets/images/customization_demo.png" width="600"/>
+> 
+> A sample customization.
+
 <br>
 
 
@@ -23,6 +27,8 @@ By "styles" I mean [ANSI SGR codes](https://en.wikipedia.org/wiki/ANSI_escape_co
 
 ## Separator Line
 ### Toggle Separator
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_line.png" width="500"/>
+
 *`HEADLINE_LINE_MODE`*  
 Whether to print the separator line above the prompt.
 * `on` – always print the line
@@ -51,6 +57,8 @@ Whether to print each segment of prompt
 * `false` – don't print segment or associated joints
 
 ### Symbols
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_prefixes.png" width="500"/>
+
 *`HEADLINE_USER_PREFIX`, `HEADLINE_HOST_PREFIX`, `HEADLINE_PATH_PREFIX`, `HEADLINE_BRANCH_PREFIX`*  
 Symbols to prepend to each segment of info line. The symbols are from your font. More details on [[Terminal Setup|Terminal-Setup]] page.
 
@@ -67,6 +75,8 @@ Styles to apply to each segment. The default style applies to the entire informa
 | *`HEADLINE_STYLE_DEFAULT`* | (none)          |
 
 ### Joints
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_joints.png" width="500"/>
+
 The connector strings between information segments.
 | Variable                      | Default  |
 |-------------------------------|----------|
@@ -91,12 +101,16 @@ Whether info line is in `$PROMPT` or printed by `precmd`. This option exists bec
 
 ## Git Status
 ### Toggle Counts
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_counts.png" width="500"/>
+
 *`HEADLINE_DO_GIT_STATUS_COUNTS`*  
 Whether to show count of each status. It can make the status segment a bit cluttery, so also consider setting the `HEADLINE_STATUS_TO_STATUS` joint character
 * `true` – show counts
 * `false` – don't show counts
 
 ### Status Characters
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_status.png" width="500"/>
+
 Characters used to represent each Git status.
 | Variable                   | Default | Meaning          |
 |----------------------------|---------|------------------|
@@ -120,6 +134,8 @@ headline_git_status() { print $(my_git_status) }
 
 
 ## Prompt Line
+<img src="https://raw.githubusercontent.com/moarram/headline/assets/images/highlight_prompt.png" width="500"/>
+
 *`HEADLINE_PROMPT`*  
 Prompt line string, which by default shows `$` normally and `#` for root. Supports [Zsh prompt expansion](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html), so you could use `"%#"` to get `%` normally and `#` for root.
 
