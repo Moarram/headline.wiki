@@ -1,4 +1,4 @@
-To install Headline, download the `headline.zsh-theme` file and source it in your `~/.zshrc`. To see your changes open a new shell (or reload with `. ~/.zshrc`).
+To install Headline, download the `headline.zsh-theme` file and source it in your `~/.zshrc`. To see your changes open a new shell (or re-source with `. ~/.zshrc`).
 
 <br>
 
@@ -10,7 +10,7 @@ git clone https://github.com/moarram/headline.git
 ```
 
 In your `~/.zshrc`, source the `headline.zsh-theme` file in the repository.
-```sh
+```
 source your/path/to/headline.zsh-theme
 ```
 
