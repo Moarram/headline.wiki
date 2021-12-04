@@ -1,12 +1,5 @@
 Take a look in the `headline.zsh-theme` file to see all the customization variables (they start [around line 70](https://github.com/Moarram/headline/blob/main/headline.zsh-theme#L70)). This wiki page is non-exhaustive.
 
-## Contents
-* [General](#general)
-* [Separator Line](#separator-line)
-* [Information Line](#information-line)
-* [Git Status](#git-status)
-* [Prompt Line](#prompt-line)
-
 <br>
 
 
