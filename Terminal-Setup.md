@@ -10,7 +10,7 @@ For the continuous separator line above the prompt you need a font with ligature
 
 
 ## Symbols
-For symbols you could use a font patched with [Nerd Fonts](https://www.nerdfonts.com/), such as [FiraCode Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/FiraCode).
+For symbols you could use a font patched with [Nerd Fonts](https://www.nerdfonts.com/), such as [FiraCode Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/FiraCode). The FiraCode Nerd Font in the official Nerd Font repo is a bit outdated, so if it doesn't work you could try patching it yourself.
 
 ### Install FiraCode Nerd Font
 1. Follow the link to [FiraCode Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/FiraCode), navigate to the `ttf` file for the font size you want (such as `Regular > complete > Fira Code Regular Nerd Font Complete.ttf`, and download it (right click should have an option)
